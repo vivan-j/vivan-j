@@ -82,9 +82,14 @@
 			description: 'browser games library built for entertainment. no downloads required.'
 		},
 		{
-			name: 'smth.tech',
-			url: 'https://smth.tech',
-			description: 'timer, unit converter, weather, wordle, and more. free tools without ads.'
+			name: 'fih.nz',
+			url: 'https://fih.nz',
+			description: 'timer, unit converter, weather, and more. free tools without ads.'
+		},
+		{
+			name: 'elsewhere',
+			url: 'https://elsewhere.day',
+			description: 'a daily game where you have to guess 3 locations based on clues.'
 		}
 	];
 
@@ -132,10 +137,10 @@
 						<span class="link-tooltip">vivanj</span>
 					</span>
 					<span class="link-with-tooltip">
-						<a href="https://instagram.com/vivan.jaiswal1" target="_blank" rel="noopener noreferrer"
+						<a href="https://instagram.com/vivan.j0" target="_blank" rel="noopener noreferrer"
 							>instagram</a
 						>
-						<span class="link-tooltip">vivan.jaiswal1</span>
+						<span class="link-tooltip">vivan.j0</span>
 					</span>
 					<span class="chess-link">
 						<a
