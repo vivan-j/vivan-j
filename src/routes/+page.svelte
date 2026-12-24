@@ -90,6 +90,11 @@
 			name: 'elsewhere',
 			url: 'https://elsewhere.day',
 			description: 'a daily game where you have to guess 3 locations based on clues.'
+		},
+		{
+			name: 'im2lazy',
+			url: 'https://im2lazy.fih.nz',
+			description: 'im2lazy is a small bar that sits on your screen that lets you do whatever you need.'
 		}
 	];
 
